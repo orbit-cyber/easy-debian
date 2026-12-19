@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Easy Debian Clipboard History
+GenericName=Clipboard History
+Comment=Review and recopy recent text from the clipboard
+Exec=python3 /usr/share/easy-debian-clipboard-history/app.py
+Icon=edit-copy
+Terminal=false
+Categories=System;Utility;
+Keywords=clipboard;history;copy;paste;
+StartupNotify=true

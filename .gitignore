@@ -1,0 +1,11 @@
+/binary/
+/chroot/
+/cache/
+/artifacts/
+/config/*
+!/config/package-lists/
+!/config/package-lists/**
+!/config/includes.chroot/
+!/config/includes.chroot/**
+*.iso
+build.log

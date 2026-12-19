@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+
+lb config noauto \
+  --distribution stable \
+  --architectures amd64 \
+  --archive-areas "main contrib non-free non-free-firmware" \
+  --binary-images iso-hybrid \
+  --debian-installer live \
+  --bootappend-live "boot=live components hostname=easy-debian quiet splash" \
+  --iso-application "Easy Debian" \
+  --iso-publisher "Easy Debian" \
+  --iso-volume "EASY_DEBIAN" \
+  "$@"

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Easy Debian System Information
+GenericName=System Information
+Comment=View and copy details about this computer
+Exec=python3 /usr/share/easy-debian-system-info/app.py
+Icon=computer
+Terminal=false
+Categories=System;Utility;
+StartupNotify=true

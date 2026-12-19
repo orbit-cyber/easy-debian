@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Restore Files from Backup
+GenericName=Backup Restore
+Comment=Browse a Déjà Dup backup and restore selected files or folders
+Exec=deja-dup --restore
+Icon=document-revert
+Terminal=false
+Categories=System;Utility;
+Keywords=backup;restore;files;folders;
+StartupNotify=true

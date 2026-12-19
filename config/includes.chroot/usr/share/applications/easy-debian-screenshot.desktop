@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Screenshot and Snipping Tool
+GenericName=Screenshot Tool
+Comment=Capture the screen, a window, or a selected region
+Exec=python3 /usr/share/easy-debian-screenshot/app.py
+Icon=applets-screenshooter
+Terminal=false
+Categories=Graphics;Utility;
+StartupNotify=true

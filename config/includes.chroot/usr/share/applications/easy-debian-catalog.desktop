@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Easy Debian App Catalog
+GenericName=Application Catalog
+Comment=Find and install useful programs from Debian
+Exec=python3 /usr/share/easy-debian-catalog/app.py
+Icon=system-software-install
+Terminal=false
+Categories=System;Utility;
+StartupNotify=true

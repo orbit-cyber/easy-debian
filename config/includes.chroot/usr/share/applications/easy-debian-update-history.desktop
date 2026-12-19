@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Easy Debian Update History
+GenericName=Update History
+Comment=Review completed Debian package changes
+Exec=python3 /usr/share/easy-debian-update-history/app.py
+Icon=software-properties
+Terminal=false
+Categories=System;Utility;
+StartupNotify=true

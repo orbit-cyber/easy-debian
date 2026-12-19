@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Easy Debian Wi-Fi Help
+GenericName=Wi-Fi Help
+Comment=Learn to connect to and troubleshoot Wi-Fi
+Exec=python3 /usr/share/easy-debian-wifi/app.py
+Icon=network-wireless
+Terminal=false
+Categories=System;Utility;
+Keywords=Wi-Fi;Wireless;Network;
+StartupNotify=true

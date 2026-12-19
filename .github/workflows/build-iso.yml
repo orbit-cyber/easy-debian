@@ -1,0 +1,77 @@
+name: Build Easy Debian ISO
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build Debian Stable amd64 image
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Build installable live ISO
+        run: |
+          docker run --pull=always --rm --privileged \
+            --volume "$GITHUB_WORKSPACE:/workspace" \
+            --workdir /workspace \
+            debian:stable-slim \
+            sh -euxc '
+              export DEBIAN_FRONTEND=noninteractive
+              apt-get update
+              apt-get install -y --no-install-recommends \
+                live-build \
+                debootstrap \
+                squashfs-tools \
+                xorriso \
+                isolinux \
+                syslinux-common \
+                grub-pc-bin \
+                grub-efi-amd64-bin \
+                grub-efi-ia32-bin \
+                mtools \
+                dosfstools
+
+              sh auto/config
+              lb build
+
+              iso=$(find . -maxdepth 3 -type f -name "*.iso" ! -path "./artifacts/*" -print -quit)
+              test -n "$iso"
+              xorriso -indev "$iso" -toc >/dev/null
+
+              mkdir -p artifacts
+              cp "$iso" artifacts/easy-debian-amd64.iso
+              cd artifacts
+              sha256sum easy-debian-amd64.iso > SHA256SUMS
+            '
+
+      - name: Upload downloadable ISO
+        uses: actions/upload-artifact@v4
+        with:
+          name: easy-debian-amd64-iso
+          path: artifacts/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14
+
+      - name: Publish latest GitHub release
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="build-${GITHUB_RUN_NUMBER}-${GITHUB_RUN_ATTEMPT}"
+          gh release create "$tag" \
+            artifacts/easy-debian-amd64.iso \
+            artifacts/SHA256SUMS \
+            --title "Easy Debian build ${GITHUB_RUN_NUMBER}" \
+            --notes "Automated amd64 live installer built from commit ${GITHUB_SHA}." \
+            --latest

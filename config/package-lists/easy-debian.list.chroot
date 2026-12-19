@@ -1,0 +1,33 @@
+# XFCE provides the lightweight desktop and its appearance/device settings.
+task-xfce-desktop
+xfce4-settings
+network-manager-gnome
+
+# Web browser, graphical package manager, screenshot capture, and file backups.
+firefox-esr
+synaptic
+xfce4-screenshooter
+deja-dup
+unattended-upgrades
+
+# Debian's desktop launcher for the live installer.
+debian-installer-launcher
+
+# System firewall control.
+ufw
+
+# CUPS printing and its graphical printer setup/discovery tools.
+cups
+cups-browsed
+system-config-printer
+
+# Bluetooth adapter support and a graphical manager for pairing devices.
+bluez
+blueman
+
+# Antivirus engine, automatic updates, and its graphical application.
+clamav
+clamav-freshclam
+python3-tk
+pkexec
+lxpolkit

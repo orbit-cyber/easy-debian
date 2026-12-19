@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Easy Debian Firewall
+GenericName=Firewall Settings
+Comment=Turn the system firewall on or off
+Exec=python3 /usr/share/easy-debian-firewall/app.py
+Icon=security-high
+Terminal=false
+Categories=System;Security;
+StartupNotify=true

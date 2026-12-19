@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Welcome to Easy Debian
+Comment=Show the first-run desktop guide
+Exec=python3 /usr/share/easy-debian-welcome/app.py --first-run
+OnlyShowIn=XFCE;
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

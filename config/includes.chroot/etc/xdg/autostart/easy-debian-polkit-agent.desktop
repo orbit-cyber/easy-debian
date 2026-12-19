@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Easy Debian Authorization Agent
+Comment=Provide graphical authorization prompts for administrator tasks
+Exec=lxpolkit
+OnlyShowIn=XFCE;
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Easy Debian Disk Space Analyzer
+GenericName=Disk Usage Analyzer
+Comment=See which folders and files use storage space
+Exec=python3 /usr/share/easy-debian-disk-analyzer/app.py
+Icon=drive-harddisk
+Terminal=false
+Categories=System;Utility;
+StartupNotify=true

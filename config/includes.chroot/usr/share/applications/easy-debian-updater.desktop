@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Easy Debian System Updater
+GenericName=System Updater
+Comment=Check for and install Debian system updates
+Exec=python3 /usr/share/easy-debian-updater/app.py
+Icon=system-software-update
+Terminal=false
+Categories=System;Utility;
+StartupNotify=true

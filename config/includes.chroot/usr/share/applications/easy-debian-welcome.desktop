@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Welcome to Easy Debian
+GenericName=Desktop Guide
+Comment=Learn about your desktop, apps, updates, and antivirus
+Exec=python3 /usr/share/easy-debian-welcome/app.py
+Icon=help-about
+Terminal=false
+Categories=System;Utility;
+StartupNotify=true

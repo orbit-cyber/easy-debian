@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Easy Debian Antivirus
+GenericName=Antivirus Scanner
+Comment=Update virus definitions and scan files with ClamAV
+Exec=python3 /usr/share/easy-debian-antivirus/app.py
+Icon=security-high
+Terminal=false
+Categories=System;Security;
+StartupNotify=true

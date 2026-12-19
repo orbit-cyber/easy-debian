@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Easy Debian Printer Setup
+GenericName=Printer Setup Help
+Comment=Set up a printer and print a test page
+Exec=python3 /usr/share/easy-debian-printer-help/app.py
+Icon=printer
+Terminal=false
+Categories=HardwareSettings;Settings;

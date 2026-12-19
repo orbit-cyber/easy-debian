@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Easy Debian Bluetooth Help
+GenericName=Bluetooth Setup
+Comment=Connect and troubleshoot Bluetooth devices
+Exec=python3 /usr/share/easy-debian-bluetooth-help/app.py
+Icon=bluetooth
+Terminal=false
+Categories=System;Settings;HardwareSettings;
+StartupNotify=true
