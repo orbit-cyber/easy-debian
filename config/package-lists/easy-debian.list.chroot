@@ -1,6 +1,13 @@
-# XFCE provides the lightweight desktop and its appearance/device settings.
+# Keep the image compact by installing the desktop's useful extras explicitly.
 task-xfce-desktop
 xfce4-settings
+xfce4-terminal
+xfce4-power-manager
+xfce4-notifyd
+lightdm-gtk-greeter
+thunar-volman
+thunar-archive-plugin
+tumbler
 network-manager-gnome
 
 # Web browser, graphical package manager, screenshot capture, and file backups.
